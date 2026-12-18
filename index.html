@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mahim Mahamud | Frontend Developer in the Making</title>
+  <meta name="description" content="Portfolio of Mahim Mahamud, a frontend developer from Dhaka building responsive websites with HTML, CSS and JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#home" class="logo">mahim<span>.</span></a>
+    <nav id="menu" class="menu">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-tools">
+      <button id="theme" class="icon-btn" aria-label="Toggle dark and light mode">&#9790;</button>
+      <button id="burger" class="icon-btn burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text reveal">
+        <p class="status"><b></b> Open to learn, build and collaborate</p>
+        <h1>Hi, I'm Mahim<br><span id="typed" class="grad"></span><span class="caret"></span></h1>
+        <p class="lead">I build modern, responsive and user-friendly websites using HTML, CSS, Tailwind CSS and JavaScript.</p>
+        <div class="actions"><a href="#projects" class="btn primary">View My Projects</a><a href="#contact" class="btn ghost">Contact Me</a></div>
+      </div>
+      <button class="photo-btn reveal" id="photo-btn" aria-label="Preview profile photo"><img src="photo.jpg" alt="Portrait of Mahim Mahamud" width="320" height="320"></button>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2>About me</h2>
+      <div class="about">
+        <p>I am Mahim Mahamud, a 20-year-old from Dhaka. I completed my HSC and started learning web development on my own. I learn by building real pages, fixing bugs and making every layout work on phones, tablets and desktops.</p>
+        <p id="more-text" class="more" hidden>My goal is to become a frontend developer who can work in the job and freelance market. I practice by building real projects, reading other people's code, and improving each project after I finish it. Next I want to learn React, so I can build bigger apps.</p>
+          <button id="more" class="btn ghost small" aria-expanded="false">Read more</button>
+          <ul class="facts"><li><span>Name</span>Mahim Mahamud</li><li><span>Age</span>20</li><li><span>Education</span>HSC completed</li><li><span>Location</span>Dhaka</li></ul>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2>Skills</h2>
+      <h3 class="sub">Currently learning (my honest progress)</h3>
+      <div class="bars" id="bars"></div>
+      <h3 class="sub">Coming next</h3>
+      <ul class="tags next"><li>React.js</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>Generative AI</li></ul>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <div class="filters"><div class="chips" id="chips"></div><input id="psearch" type="search" placeholder="Search projects or tech" aria-label="Search projects"></div>
+      <div class="grid" id="grid" aria-live="polite"></div>
+      <div class="pager" id="pager"></div>
+    </section>
+
+    <section id="github" class="section reveal">
+      <h2>Live from GitHub</h2>
+      <div class="grid" id="gh-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section reveal">
+      <h2>Services</h2>
+      <div class="grid3">
+        <div class="panel"><h3>Responsive websites</h3><p>Pages that look right on every screen size.</p></div>
+        <div class="panel"><h3>Landing pages</h3><p>Clean one-page sites for a person or business.</p></div>
+        <div class="panel"><h3>JavaScript features</h3><p>Menus, filters, forms, calculators and small apps.</p></div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2>Education &amp; experience</h2>
+      <ol class="timeline">
+        <li><b>HSC</b><p>Completed.</p></li>
+        <li><b>Web development</b><p>Self-learning HTML, CSS, Tailwind CSS, JavaScript and Git.</p></li>
+        <li><b>Practice projects</b><p>Restaurant site, newspaper site, portfolio, to-do app, calculator and weather app.</p></li>
+      </ol>
+    </section>
+
+    <section id="blog" class="section reveal">
+      <h2>Blog</h2>
+      <div class="grid" id="blog-grid"></div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <div class="contact">
+        <ul class="links">
+          <li><a href="mailto:mahmudmahim42@gmail.com">Email<small>mahmudmahim42@gmail.com</small></a></li>
+          <li><a href="https://wa.me/8801872280827" target="_blank" rel="noopener">WhatsApp<small>01872280827</small></a></li>
+          <li><a href="https://github.com/mahmudmahim42-del" target="_blank" rel="noopener">GitHub<small>mahmudmahim42-del</small></a></li>
+          <li><a href="https://www.facebook.com/mahim.khan.217644/" target="_blank" rel="noopener">Facebook<small>mahim.khan.217644</small></a></li>
+          <li><button id="copy" class="btn ghost full">Copy email</button></li>
+        </ul>
+        <form id="form" novalidate>
+          <label>Name<input id="name" type="text" autocomplete="name"></label>
+          <label>Email<input id="email" type="email" autocomplete="email"></label>
+          <label>Message<textarea id="msg" rows="4"></textarea></label>
+          <button class="btn primary" type="submit">Send message</button>
+          <p id="note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>&copy; <span id="year"></span> Mahim Mahamud. Dhaka, Bangladesh.</p>
+    <p class="soc"><a href="https://github.com/mahmudmahim42-del" target="_blank" rel="noopener">GitHub</a><a href="https://www.facebook.com/mahim.khan.217644/" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/8801872280827" target="_blank" rel="noopener">WhatsApp</a><a href="#admin">Admin</a></p>
+  </footer>
+
+  <section class="admin" id="admin" hidden aria-label="Admin dashboard"><div class="admin-box" id="admin-box"></div></section>
+  <button class="chat-fab" id="chat-fab" aria-label="Open chat assistant">Chat</button>
+  <div class="chat" id="chat" hidden>
+    <div class="chat-head"><b>Ask about Mahim</b><button id="chat-x" class="x" aria-label="Close chat">&times;</button></div>
+    <div class="chat-log" id="chat-log" aria-live="polite"></div>
+    <form class="chat-form" id="chat-form"><input id="chat-in" placeholder="Type a question" aria-label="Your question" autocomplete="off"><button class="btn primary small">Send</button></form>
+  </div>
+  <button id="top" class="to-top" aria-label="Scroll to top" hidden>&uarr;</button>
+  <div class="modal" id="modal" hidden><div class="box" id="modal-box"></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
